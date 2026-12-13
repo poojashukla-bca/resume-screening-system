@@ -81,4 +81,10 @@ resume-screening-system/
 ---
 
 ## 📜 License
-Developed for academic and educational purposes (**BCA Final Year Project**).
+Developed for academic and educational purposes (**BCA Final Year Project
+
+---
+## Team Members
+* **Pooja Shukla**
+* **Sonak Tanjorkar** (`24S01BCA0069`)
+* **Sakshi Panchal** (`24S01BCA0052`)
